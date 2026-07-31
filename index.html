@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco-Mart</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+
+<body>
+    <div id="cart-message" class="cart-message">Added to cart successfully ✅</div>
+
+    <header>
+
+        <input type="checkbox" name="" id="toggler">
+        <label for="toggler" class="fas fa-bars"></label>
+        <a href="" class="logo">Eco-Mart<span>.</span></a>
+
+        <nav class="navbar">
+            <a href="#home">home</a>
+            <a href="#about">about</a>
+            <a href="#products">product</a>
+            <a href="#reviwe">reviwe</a>
+            <a href="#contact">contact</a>
+        </nav>
+
+        <div class="icons">
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" id="cart-icon" class="fas fa-shopping-cart"></a>
+        </div>
+    </header>
+
+
+
+    <section class="home" id="home">
+        <div class="content">
+            <h3>Eco FRIENDLY PRODUCTS</h3>
+            <span>Recycled and Sustainable Products</span>
+            <p>Eco-Mart is a sustainable shopping platform for eco-friendly products.
+                We promote green living by reducing waste and protecting nature.
+                Our products are safe, reusable, and environmentally responsible.
+                Choose Eco-Mart to build a better future for our planet.</p>
+            <a href="#products" class="btn">shop now</a>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h1 class="heading"><span>About</span> us</h1>
+
+        <div class="row">
+            <div class="video-container">
+                <video src="static/images/World-Environment-Day_82.mp4" autoplay muted loop></video>
+                <h3>World Environment Day</h3>
+            </div>
+            <div class="content">
+                <h3>why choose us</h3>
+                <p>EcoMart offers high-quality eco-friendly products that support sustainable living and
+                    reduce environmental impact. We focus on affordability, quality, and ease of shopping
+                    for our customers. Our platform is simple, secure, and user-friendly. By choosing EcoMart,
+                    you help protect the environment and support a greener future.</p>
+                <a href="#" class="btn">learn more</a>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!--product section-->
+    <section class="products" id="products">
+        <h1 class="heading">Eco <span>products</span> </h1>
+        <div class="box-container">
+            <div class="box">
+                <span class="discount">-10%</span>
+                <div class="image">
+                    <img src="static/images/img-1.jpg" alt="">
+                    <div class="icons">
+                        <button class="fas fa-heart"></button>
+                        <button class="cart-btn">add to cart</button>
+                        <button class="fas fa-share"></button>
+                    </div>
+                </div>
+                <div class="content">
+                    <h3>Eco Cups</h3>
+                    <div class="price">$12.99 <span>$15.99</span></div>
+                </div>
+            </div>
+
+            <div class="box">
+                <span class="discount">-15%</span>
+                <div class="image">
+                    <img src="static/images/img-2.jpg" alt="">
+                    <div class="icons">
+                        <button class="fas fa-heart"></button>
+                        <button class="cart-btn">add to cart</button>
+                        <button class="fas fa-share"></button>
+                    </div>
+                </div>
+                <div class="content">
+                    <h3>Bambo Tooth Brush</h3>
+                    <div class="price">$12.99 <span>$15.99</span></div>
+                </div>
+            </div>
+
+            <div class="box">
+                <span class="discount">-40%</span>
+                <div class="image">
+                    <img src="static/images/img-3.png" alt="logo">
+                    <div class="icons">
+                        <button class="fas fa-heart"></button>
+                        <button class="cart-btn">add to cart</button>
+                        <button class="fas fa-share"></button>
+                    </div>
+                </div>
+                <div class="content">
+                    <h3>Corton T-Shirt</h3>
+                    <div class="price">$12.99 <span>$15.99</span></div>
+                </div>
+            </div>
+
+            <div class="box">
+                <span class="discount">-10%</span>
+                <div class="image">
+                    <img src="static/images/img-4.jpg" alt="">
+                    <div class="icons">
+                        <button class="fas fa-heart"></button>
+                        <button class="cart-btn">add to cart</button>
+                        <button class="fas fa-share"></button>
+                    </div>
+                </div>
+                <div class="content">
+                    <h3>Hemp Yoga Mat</h3>
+                    <div class="price">$12.99 <span>$15.99</span></div>
+                </div>
+            </div>
+
+            <div class="box">
+                <span class="discount">-10%</span>
+                <div class="image">
+                    <img src="static/images/img-5.jpg" alt="">
+                    <div class="icons">
+                        <button class="fas fa-heart"></button>
+                        <button class="cart-btn">add to cart</button>
+                        <button class="fas fa-share"></button>
+                    </div>
+                </div>
+                <div class="content">
+                    <h3>Stainless Steel Water Bottel</h3>
+                    <div class="price">$12.99 <span>$15.99</span></div>
+                </div>
+            </div>
+
+            <div class="box">
+                <span class="discount">-10%</span>
+                <div class="image">
+                    <img src="static/images/img-6.jpg" alt="">
+                    <div class="icons">
+                        <button class="fas fa-heart"></button>
+                        <button class="cart-btn">add to cart</button>
+                        <button class="fas fa-share"></button>
+                    </div>
+                </div>
+                <div class="content">
+                    <h3>Eco Lamp</h3>
+                    <div class="price">$12.99 <span>$15.99</span></div>
+                </div>
+            </div>
+
+            <div class="box">
+                <span class="discount">-10%</span>
+                <div class="image">
+                    <img src="static/images/img 7.jpg" alt="">
+                    <div class="icons">
+                        <button class="fas fa-heart"></button>
+                        <button class="cart-btn">add to cart</button>
+                        <button class="fas fa-share"></button>
+                    </div>
+                </div>
+                <div class="content">
+                    <h3>Bamboo tifin box</h3>
+                    <div class="price">$12.99 <span>$15.99</span></div>
+                </div>
+            </div>
+
+            <div class="box">
+                <span class="discount">-10%</span>
+                <div class="image">
+                    <img src="static/images/img-8.webp" alt="">
+                    <div class="icons">
+                        <button class="fas fa-heart"></button>
+                        <button class="cart-btn">add to cart</button>
+                        <button class="fas fa-share"></button>
+                    </div>
+                </div>
+                <div class="content">
+                    <h3>Bamboo Pen</h3>
+                    <div class="price">$12.99 <span>$15.99</span></div>
+                </div>
+            </div>
+
+            <div class="box">
+                <span class="discount">-10%</span>
+                <div class="image">
+                    <img src="static/images/img-9.jpg" alt="">
+                    <div class="icons">
+                        <button class="fas fa-heart"></button>
+                        <button class="cart-btn">add to cart</button>
+                        <button class="fas fa-share"></button>
+                    </div>
+                </div>
+                <div class="content">
+                    <h3>Coconute Scrubber</h3>
+                    <div class="price">$12.99 <span>$15.99</span></div>
+                </div>
+            </div>
+
+            <div class="box">
+                <span class="discount">-10%</span>
+                <div class="image">
+                    <img src="static/images/img-10.webp" alt="">
+                    <div class="icons">
+                        <button class="fas fa-heart"></button>
+                        <button class="cart-btn">add to cart</button>
+                        <button class="fas fa-share"></button>
+                    </div>
+                </div>
+                <div class="content">
+                    <h3>Palm Leaf Plates</h3>
+                    <div class="price">$12.99 <span>$15.99</span></div>
+                </div>
+            </div>
+
+            <div class="box">
+                <span class="discount">-10%</span>
+                <div class="image">
+                    <img src="static/images/img-11.jpg" alt="">
+                    <div class="icons">
+                        <button class="fas fa-heart"></button>
+                        <button class="cart-btn">add to cart</button>
+                        <button class="fas fa-share"></button>
+                    </div>
+                </div>
+                <div class="content">
+                    <h3>Bamboo Water Bottle</h3>
+                    <div class="price">$12.99 <span>$15.99</span></div>
+                </div>
+            </div>
+
+            <div class="box">
+                <span class="discount">-10%</span>
+                <div class="image">
+                    <img src="static/images/img-12.webp" alt="">
+                    <div class="icons">
+                        <button class="fas fa-heart"></button>
+                        <button class="cart-btn">add to cart</button>
+                        <button class="fas fa-share"></button>
+                    </div>
+                </div>
+                <div class="content">
+                    <h3>Wooden Spoon</h3>
+                    <div class="price">$12.99 <span>$15.99</span></div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!--product section close-->
+
+    <!--reviwe section start-->
+
+    <section class="reviwe" id="reviwe">
+
+        <h1 class="heading">Customers <span>review</span></h1>
+        <div class="box-container">
+            <div class="box">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Inventore nemo adipisci cupiditate ipsa
+                    esse iste!</p>
+                <div class="user">
+                    <img src="static/images/img-2.jpg" alt="">
+                    <div class="user-info">
+                        <h3>john leo</h3>
+                        <span>Happy customer</span>
+                    </div>
+                </div>
+                <span class="fas fa-quote-right"></span>
+            </div>
+
+            <div class="box">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Inventore nemo adipisci cupiditate ipsa
+                    esse iste!</p>
+                <div class="user">
+                    <img src="static/images/img-2.jpg" alt="">
+                    <div class="user-info">
+                        <h3>john leo</h3>
+                        <span>Happy customer</span>
+                    </div>
+                </div>
+                <span class="fas fa-quote-right"></span>
+            </div>
+
+            <div class="box">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Inventore nemo adipisci cupiditate ipsa
+                    esse iste!</p>
+                <div class="user">
+                    <img src="static/images/img-2.jpg" alt="">
+                    <div class="user-info">
+                        <h3>john leo</h3>
+                        <span>Happy customer</span>
+                    </div>
+                </div>
+                <span class="fas fa-quote-right"></span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--reviwe section close-->
+
+    <!--cart section starts-->
+
+    <section class="cart" id="cart">
+        <h2 class="cart-title">Your cart</h2>
+        <div class="cart-content">
+        </div>
+        <div class="total">
+            <div class="total-title">Total</div>
+            <div class="total-price">$0</div>
+        </div>
+        <button class="btn" id="buy-now">Buy now</button>
+        <i class="fa-solid fa-xmark" id="cart-close"></i>
+    </section>
+
+    <!--cart section close-->
+
+    <!--contect section starts-->
+
+    <section class="contact" id="contact">
+
+        <h1 class="heading"><span>Contact</span>Us</h1>
+        <div class="row">
+            <form id="contact-form">
+                <input type="text"   id="c-name"    placeholder="name"    class="box" required>
+                <input type="email"  id="c-email"   placeholder="email"   class="box" required>
+                <input type="number" id="c-phone"   placeholder="number"  class="box" required>
+                <textarea id="c-msg" class="box" placeholder="message" cols="30" rows="10" required></textarea>
+                <button type="submit" class="btn">send message</button>
+            </form>
+            <div class="image">
+                <img src="static/images/log.jpg" alt="">
+            </div>
+        </div>
+
+    </section>
+
+    <!--contect section close-->
+
+    <!-- original cart script — untouched -->
+    <script src="static/script.js"></script>
+
+    <script>
+    // ─────────────────────────────────────────────────────────────
+    //  Supabase wiring — only auth session + contact form
+    //  Everything else (cart, UI) is the original script.js
+    // ─────────────────────────────────────────────────────────────
+    const SUPABASE_URL  = 'https://sccbzqbqlyvqkeiniccr.supabase.co';
+    const SUPABASE_ANON = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNjY2J6cWJxbHl2cWtlaW5pY2NyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzU5MTgyMTAsImV4cCI6MjA5MTQ5NDIxMH0.TcNOINF978PapEjQfnrgvXo5kUdWrZYOGEuhs09wO7Y';
+    const { createClient } = supabase;
+    const sb = createClient(SUPABASE_URL, SUPABASE_ANON);
+
+    // ── Contact form → Supabase contacts table ────────────────────
+    document.getElementById('contact-form').addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        const name    = document.getElementById('c-name').value.trim();
+        const email   = document.getElementById('c-email').value.trim();
+        const phone   = document.getElementById('c-phone').value.trim();
+        const message = document.getElementById('c-msg').value.trim();
+
+        if (!name || !email || !message) return;
+
+        const { error } = await sb.from('contacts').insert({ name, email, phone, message });
+
+        const btn = e.target.querySelector('button[type="submit"]');
+        if (error) {
+            btn.textContent = 'Failed ✗';
+            setTimeout(() => btn.textContent = 'send message', 2000);
+        } else {
+            btn.textContent = 'Sent ✅';
+            e.target.reset();
+            setTimeout(() => btn.textContent = 'send message', 2500);
+        }
+    });
+    </script>
+
+</body>
+
+</html>
